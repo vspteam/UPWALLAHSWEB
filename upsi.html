@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UP Police SI Study Tracker | UP WALLAH'S</title>
+<meta name="description" content="Daily targets, tests and progress in one place. UP WALLAH'S Study Tracker.">
+<meta name="theme-color" content="#053b45">
+<meta property="og:title" content="UP Police SI Study Tracker | UP WALLAH'S">
+<meta property="og:description" content="Daily targets, tests and progress in one place.">
+<link rel="manifest" href="manifest-upsi.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w">
+ <div class="row sb nw"><div class="br"><img id="bi" alt=""><span id="bn"></span></div><button class="gear" data-a="tab:set"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4M16 4v4M8 10v4M14 16v4"/></svg>Settings</button></div>
+ <div class="hero"><div><p id="hi"></p><h1 id="dayT"></h1><p id="exam"></p></div><svg id="ring" viewBox="0 0 120 120" role="img" aria-label="Progress"></svg></div>
+ <div id="kp"></div>
+</div></header>
+<main class="w">
+ <section id="today"></section><section id="plan" hidden></section><section id="syl" hidden></section><section id="tests" hidden></section><section id="prog" hidden></section><section id="set" hidden></section>
+ <footer><div id="lk"></div></footer>
+</main>
+<nav aria-label="Main"><div class="w" id="nav"></div></nav>
+<div id="tim" hidden></div>
+<div id="ob" role="dialog" aria-label="Create your plan" hidden></div>
+<div id="iv" role="dialog" aria-label="Image" hidden></div>
+<div id="toast" role="status"></div>
+<noscript>Please turn on JavaScript in your browser to use this tracker.</noscript>
+<script src="settings.js"></script>
+<script src="brand.js"></script>
+<script src="config-upsi.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
